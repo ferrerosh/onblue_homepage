@@ -6,34 +6,70 @@
   <title>OnBlue</title>
   <style>
     body {
-      font-family: Arial, sans-serif;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       text-align: center;
-      margin: 50px;
-      background: #f4f7fa;
-      color: #333;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #1A5CFF, #00C9FF);
+      color: #fff;
     }
-    h1 { color: #1A5CFF; }
-    .container {
-      max-width: 600px;
-      margin: auto;
+    .overlay {
+      background: rgba(0, 0, 0, 0.5);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       padding: 20px;
+    }
+    .container {
+      max-width: 650px;
       background: white;
-      border-radius: 10px;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      color: #333;
+      border-radius: 15px;
+      padding: 40px 30px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #1A5CFF;
+    }
+    h2 {
+      font-size: 1.3rem;
+      font-weight: normal;
+      margin-bottom: 25px;
+      color: #555;
+    }
+    p {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 20px;
     }
     a {
       color: #1A5CFF;
+      font-weight: bold;
       text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <h1>OnBlue</h1>
-    <p><strong>Mission:</strong> 금융 지식의 대중화<br>
-       <strong>Vision:</strong> 누구나 금융과 디지털 자산을 쉽게 이해하고 활용하는 세상</p>
-    <p>현재 AI 기반 디지털 자산 온보딩 플랫폼 <strong>"BlueButton"</strong>을 개발 중입니다.</p>
-    <p>문의: <a href="mailto:contact@onblue.xyz">contact@onblue.xyz</a></p>
+  <div class="overlay">
+    <div class="container">
+      <h1>OnBlue</h1>
+      <h2>Finance, Powered by AI and Data</h2>
+      <p><strong>Mission:</strong> Democratizing financial knowledge</p>
+      <p><strong>Vision:</strong> Creating a world where everyone can understand and use digital assets with confidence</p>
+      <p>We are currently building <strong>"BlueButton"</strong>, an AI-powered digital asset onboarding platform that makes learning and experiencing DeFi safe, simple, and engaging.</p>
+      <p>Contact us: <a href="mailto:og1991@onblue.xyz">og1991@onblue.xyz</a></p>
+    </div>
   </div>
 </body>
 </html>
